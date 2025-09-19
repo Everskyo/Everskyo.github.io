@@ -1,0 +1,194 @@
+/* ==== VARIABLES DE COLORES Y FUENTES ==== */
+:root {
+  --bg: #f6f8fb; /* Color de fondo principal */
+  --card: #ffffff; /* Color de las tarjetas */
+  --accent: #0b5fff; /* Color de botones y acentos */
+  --muted: #6b7280; /* Color de texto secundario */
+  font-family: Arial, Helvetica, sans-serif; /* Fuente global */
+}
+
+/* ==== CONFIGURACIÓN GENERAL ==== */
+* {
+  box-sizing: border-box; /* Incluye padding y borde en el tamaño total */
+}
+
+body {
+  margin: 0; /* Quita margen por defecto */
+  background: var(--bg); /* Fondo liso */
+  color: #111827; /* Texto en color oscuro */
+  padding: 20px; /* Espaciado interno */
+}
+
+/* ==== CONTENEDOR PRINCIPAL ==== */
+.container {
+  max-width: 900px; /* Ancho máximo de la tarjeta */
+  margin: 0 auto; /* Centrado horizontal */
+  background: var(--card); /* Fondo blanco */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 20px; /* Espacio interno */
+  display: grid; /* Diseño en columnas */
+  grid-template-columns: 1fr 300px; /* Dos columnas: principal + sidebar */
+  gap: 20px; /* Espacio entre columnas */
+}
+
+/* ==== HEADER ==== */
+header {
+  grid-column: 1 / -1; /* Header ocupa todo el ancho */
+  display: flex; /* Elementos alineados en fila */
+  justify-content: space-between; /* Nombre a la izquierda, acciones a la derecha */
+  align-items: center; /* Centra verticalmente */
+  gap: 10px; /* Espacio entre elementos */
+}
+
+.name {
+  display: flex; /* Nombre y avatar en fila */
+  gap: 12px; /* Espacio entre avatar y texto */
+  align-items: center; /* Alineados verticalmente */
+}
+
+.avatar {
+  width: 70px; /* Tamaño del recuadro */
+  height: 70px;
+  border-radius: 8px; /* Bordes redondeados */
+  background: var(--accent); /* Fondo azul */
+  display: flex; /* Para centrar el texto */
+  align-items: center;
+  justify-content: center;
+  color: white; /* Texto blanco */
+  font-weight: bold; /* Texto en negritas */
+  font-size: 22px; /* Tamaño de letras */
+}
+
+h1 {
+  margin: 0; /* Quita márgenes */
+  font-size: 22px; /* Tamaño de título */
+}
+
+p.lead {
+  margin: 0; /* Quita espacio extra */
+  color: var(--muted); /* Texto gris */
+}
+
+.actions {
+  display: flex; /* Botones en fila */
+  gap: 8px; /* Espacio entre botones */
+}
+
+.btn {
+  background: var(--accent); /* Fondo azul */
+  color: #fff; /* Texto blanco */
+  padding: 8px 12px; /* Espaciado interno */
+  border-radius: 6px; /* Bordes redondeados */
+  cursor: pointer; /* Manita al pasar */
+  font-weight: bold; /* Texto resaltado */
+  text-decoration: none; /* Quita subrayado */
+}
+
+/* ==== SECCIONES PRINCIPALES ==== */
+.main {
+  padding-right: 10px; /* Espaciado a la derecha */
+  border-right: 1px solid #ddd; /* Línea divisoria */
+}
+
+section {
+  margin-bottom: 18px; /* Espacio entre secciones */
+}
+
+h2 {
+  font-size: 16px; /* Tamaño de subtítulo */
+  margin: 0 0 8px; /* Espacio debajo */
+  color: #0f172a; /* Azul oscuro */
+}
+
+.muted {
+  color: var(--muted); /* Texto gris */
+  font-size: 14px; /* Tamaño pequeño */
+}
+
+/* ==== BLOQUES DE EXPERIENCIA ==== */
+.job {
+  background: #f9f9f9; /* Fondo gris claro */
+  border-radius: 6px; /* Bordes redondeados */
+  padding: 10px; /* Espacio interno */
+  margin-bottom: 10px; /* Espacio debajo */
+  border: 1px solid #eee; /* Borde ligero */
+}
+
+.job h3 {
+  margin: 0; /* Quita espacio arriba */
+  font-size: 15px; /* Tamaño título trabajo */
+}
+
+.job .meta {
+  font-size: 13px; /* Texto más pequeño */
+  color: var(--muted); /* Color gris */
+  margin-bottom: 6px; /* Espacio debajo */
+}
+
+/* ==== LISTA DE HABILIDADES ==== */
+ul.skills {
+  list-style: none; /* Quita viñetas */
+  padding: 0; /* Quita márgenes */
+  display: flex; /* Muestra en fila */
+  flex-wrap: wrap; /* Salta de línea si no cabe */
+  gap: 6px; /* Espacio entre habilidades */
+}
+
+ul.skills li {
+  background: #eef2ff; /* Fondo azul muy claro */
+  padding: 5px 8px; /* Espaciado */
+  border-radius: 6px; /* Bordes redondeados */
+  font-size: 13px; /* Tamaño pequeño */
+  color: #0b2540; /* Azul oscuro */
+  border: 1px solid #ccd9ff; /* Borde suave */
+}
+
+/* ==== SIDEBAR ==== */
+.sidebar {
+  padding-left: 15px; /* Espacio a la izquierda */
+}
+
+.card {
+  background: #ffffff; /* Fondo blanco */
+  border-radius: 8px; /* Bordes redondeados */
+  padding: 12px; /* Espacio interno */
+  margin-bottom: 12px; /* Espacio debajo */
+  border: 1px solid #eee; /* Borde gris */
+}
+
+.contact a {
+  color: var(--accent); /* Azul para links */
+  text-decoration: none; /* Quita subrayado */
+  font-weight: bold; /* Resalta */
+}
+
+.project-title {
+  font-weight: bold; /* Resalta títulos de proyectos */
+}
+
+/* ==== FOOTER ==== */
+footer {
+  grid-column: 1 / -1; /* Ocupa todo el ancho */
+  text-align: center; /* Centrado */
+  color: var(--muted); /* Gris */
+  font-size: 13px; /* Texto pequeño */
+  margin-top: 8px; /* Espacio arriba */
+}
+
+
+/* ==== ICONOS DE REDES ==== */
+.social-icons {
+  display: flex; /* En fila */
+  gap: 10px; /* Espacio entre iconos */
+  margin-top: 10px; /* Espacio arriba */
+}
+
+.social-icons img {
+  width: 28px; /* Tamaño del icono */
+  height: 28px;
+  cursor: pointer; /* Manita */
+}
+
+.social-icons img:hover {
+  opacity: 0.8; /* Se aclara al pasar el mouse */
+}
